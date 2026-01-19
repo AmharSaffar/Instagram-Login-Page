@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main-div{
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1{
+    text-align: center;
+}
+.form-heading{
+    font-size: 20px;
+    padding-bottom: 30px;
+    
+}
+
+.login-form{
+    border: 1px solid #ccc;
+    margin-top: 20px;
+    padding: 30px 20px;
+    width: 280px;
+
+}
+
+.input-fields{
+    padding: 15px;
+}
+
+input{
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width:100%;
+    margin-bottom: 8px;
+    background-color: whitesmoke;
+}
+
+.full-width{
+    display: flex;
+    width: 100%;
+}
+
+.btn{
+    padding: 8px 0px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding-bottom: 20px;
+}
+
+.btn-login{
+    border: 0;
+    background-color: rgb(31, 164, 247);
+    color: white;
+    padding: 5px 105px;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.or{
+    display: flex;
+    color:gray;
+    padding-bottom: 10px;
+}
+
+h4{
+    display: flex;
+    justify-content: center;
+    font-size: 16px;
+    padding-bottom: 15px;
+    font-weight: 600;
+}
+
+a{
+    text-decoration: none;
+}
+
+p{
+    text-align: center;
+    font-size: 13px;
+    font-weight:500;
+}
+
+.login-form1{
+    border: 1px solid #ccc;
+    margin-top: 20px;
+    padding: 30px 20px;
+    width: 280px;
+}
+
+.mdiv2{
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.f{
+    padding: 10px;
+}
